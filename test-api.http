@@ -1,0 +1,15 @@
+### 1. 创建预约
+POST http://localhost:8080/api/booking/create?sessionId=41ba08ab96934f21&slotTime=2026-06-02T15:00:00&moodTag=anxious&message=最近压力很大
+
+
+### 2. 查看我的预约
+GET http://localhost:8080/api/booking/my/41ba08ab96934f21
+
+### 3. 倾听者查看待确认预约
+GET http://localhost:8080/api/booking/pending/L001
+
+### 4. 倾听者确认预约
+PUT http://localhost:8080/api/booking/confirm?bookingId=BK5AEFC5A47B3E&listenerId=L001
+
+### 5. 取消预约
+DELETE http://localhost:8080/api/booking/cancel/BK5AEFC5A47B3E
